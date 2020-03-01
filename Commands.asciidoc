@@ -279,3 +279,47 @@ Aliases: ['player']
 Effect: Creates an auto-updating virtual audio player for the current server.
 Usage: ~player <verbose(?v)> <controllable(?c)> <disable(?d)>
 Required permission level: 𝟎```
+
+#CAVE_STORY
+```xml
+~cs_org2xm
+Aliases: ['org2xm', 'convert_org', 'cs_org2xm']
+Effect: Converts a .org file to another file format.
+Usage: ~cs_org2xm <0:org_url{attached_file}> <2:wave_url[]> <1:out_format[xm]>
+Required permission level: 𝟎
+```
+```xml
+~cs_mem2flag
+Aliases: ['cs_m2f', 'cs_mem2flag']
+Effect: Returns a sequence of Cave Story TSC commands to set a certain memory address to a certain value.
+Usage: ~cs_mem2flag <0:address> <1:value[1]>
+Required permission level: 𝟎
+```
+```xml
+~cs_hex2xml
+Aliases: ['cs_h2x', 'cs_hex2xml']
+Effect: Converts a given Cave Story hex patch to an xml file readable by Booster's Lab.
+Usage: ~cs_hex2xml <hex_data>
+Required permission level: 𝟎
+```
+```xml
+~cs_npc
+Aliases: ['cs_npc']
+Effect: Searches the Cave Story NPC list for an NPC by name or ID.
+Usage: ~cs_npc <query>
+Required permission level: 𝟎
+```
+```xml
+~cs_tsc
+Aliases: ['cs_tsc']
+Effect: Searches the Cave Story OOB flags list for a memory variable.
+Usage: ~cs_tsc <query>
+Required permission level: 𝟎
+```
+```xml
+~cs_mod
+Aliases: ['cs_search', 'cs_mod']
+Effect: Searches the Doukutsu Club and Cave Story Tribute Site Forums for an item.
+Usage: ~cs_mod <query>
+Required permission level: 𝟎
+```
