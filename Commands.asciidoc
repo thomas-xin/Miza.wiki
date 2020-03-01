@@ -1,0 +1,250 @@
+# MAIN
+~help
+Aliases: ['?', 'help']
+Effect: Shows a list of usable commands, or gives a detailed description of a command.
+Usage: ~help <command{all}> <category{all}> <verbose(?v)>
+Required permission level: -𝐢𝐧𝐟
+
+~perms
+Aliases: ['changePerms', 'perm', 'changePerm', 'perms']
+Effect: Shows or changes a user's permission level.
+Usage: ~perms <0:user{self}> <1:level{curr}> <hide(?h)>
+Required permission level: -𝐢𝐧𝐟
+
+~enableCommand
+Aliases: ['ec', 'enable', 'enableCommand']
+Effect: Shows, enables, or disables a command category in the current channel.
+Usage: ~enableCommand <command{all}> <enable(?e)> <disable(?d)> <list(?l)> <hide(?h)>
+Required permission level: 𝟎
+
+~restart
+Aliases: ['shutdown', 'restart']
+Effect: Restarts or shuts down the bot.
+Usage: ~restart 
+Required permission level: 𝐢𝐧𝐟
+
+~suspend
+Aliases: ['block', 'blacklist', 'suspend']
+Effect: Prevents a user from accessing the bot's commands. Overrides <perms>.
+Usage: ~suspend <0:user> <1:value[]>
+Required permission level: 𝐧𝐚𝐧
+
+~prefix
+Aliases: ['changePrefix', 'prefix']
+Effect: Shows or changes the prefix for commands for this server.
+Usage: ~prefix <prefix[]>
+Required permission level: 𝟎
+
+~loop
+Aliases: ['for', 'rep', 'repeat', 'while', 'loop']
+Effect: Loops a command.
+Usage: ~loop <0:iterations> <1:command> <hide(?h)>
+Required permission level: 𝟏
+
+~info
+Aliases: ['userInfo', 'info']
+Effect: Shows information about the target user or server.
+Usage: ~info <user> <verbose(?v)>
+Required permission level: 𝟎
+
+~status
+Aliases: ['state', 'status']
+Effect: Shows the bot's current program state.
+Usage: ~status 
+Required permission level: 𝟎
+
+# ADMIN
+~purge
+Aliases: ['del', 'delete', 'purge']
+Effect: Deletes a number of messages from a certain user in current channel.
+Usage: ~purge <1:user{bot}(?a)> <0:count[1]> <hide(?h)>
+Required permission level: 𝟏
+
+~ban
+Aliases: ['bans', 'unban', 'ban']
+Effect: Bans a user for a certain amount of hours, with an optional reason.
+Usage: ~ban <0:user> <1:hours[]> <2:reason[]> <hide(?h)> <verbose(?v)>
+Required permission level: 𝟑
+
+~roleGiver
+Aliases: ['verifier', 'roleGiver']
+Effect: Adds an automated role giver to the current channel.
+Usage: ~roleGiver <0:react_to[]> <1:role[]> <1:perm[]> <disable(?d)> <remover(?r)>
+Required permission level: 𝟑
+
+~defaultPerms
+Aliases: ['defaultPerm', 'defaultPerms']
+Effect: Sets the default bot permission levels for all users in current server.
+Usage: ~defaultPerms <level[]>
+Required permission level: 𝟑
+
+~rainbowRole
+Aliases: ['colourRole', 'rainbowRole']
+Effect: Causes target role to randomly change colour.
+Usage: ~rainbowRole <0:role[]> <mim_delay[12]> <disable(?d)>
+Required permission level: 𝟑
+
+~dogpile
+Aliases: ['dogpile']
+Effect: Causes Miza to automatically imitate users when 3+ of the same messages are posted in a row.
+Usage: ~dogpile <enable(?e)> <disable(?d)>
+Required permission level: 𝟑
+
+~react
+Aliases: ['autoreact', 'react']
+Effect: Causes Miza to automatically assign a reaction to messages containing the substring.
+Usage: ~react <0:react_to[]> <1:react_data[]> <disable(?d)>
+Required permission level: 𝟑
+
+~messageLog
+Aliases: ['messageLog']
+Effect: Causes Miza to log message events into the current channel.
+Usage: ~messageLog <enable(?e)> <disable(?d)>
+Required permission level: 𝟑
+
+# STRING
+~math
+Aliases: ['python', 'py', 'sympy', 'm', 'math']
+Effect: Evaluates a math formula.
+Usage: ~math <function> <verbose(?v)> <rationalize(?r)>
+Required permission level: 𝟎
+
+~uni2hex
+Aliases: ['u2h', 'uni2hex']
+Effect: Converts unicode text to hexadecimal numbers.
+Usage: ~uni2hex <string>
+Required permission level: 𝟎
+
+~hex2uni
+Aliases: ['h2u', 'hex2uni']
+Effect: Converts hexadecimal numbers to unicode text.
+Usage: ~hex2uni <string>
+Required permission level: 𝟎
+
+~uniFmt
+Aliases: ['fancy', 'fancyText', 'uniFmt']
+Effect: Creates a representation of a text string using unicode fonts.
+Usage: ~uniFmt <0:font_id> <1:string>
+Required permission level: 𝟎
+
+~translate
+Aliases: ['tr', 'translate']
+Effect: Translates a string into another language.
+Usage: ~translate <0:language> <1:string> <verbose(?v)> <google(?g)>
+Required permission level: 𝟎
+
+# IMAGE
+~img
+Aliases: ['img']
+Effect: Sends an image in the current chat from a list.
+Usage: ~img <tags[]> <url[]> <verbose(?v)> <random(?r)> <enable(?e)> <disable(?d)> <hide(?h)>
+Required permission level: 𝟎
+
+~char2emoj
+Aliases: ['c2e', 'char2emoj']
+Effect: Makes emoji blocks using a string.
+Usage: ~char2emoj <0:string> <1:emoji_1> <2:emoji_2>
+Required permission level: 𝟎
+
+~owoify
+Aliases: ['owo', 'owoify']
+Effect: owo-ifies text.
+Usage: ~owoify <string>
+Required permission level: 𝟎
+
+# NSFW
+~neko
+Aliases: ['neko']
+Effect: Pulls a random image from nekos.life and embeds it.
+Usage: ~neko <tags[neko]> <random(?r)> <verbose(?v)> <list(?l)>
+Required permission level: 𝟏
+
+~lewd
+Aliases: ['nsfw', 'lewd']
+Effect: Pulls a random image from a search on Rule34 and e621, and embeds it.
+Usage: ~lewd <query> <verbose(?v)>
+Required permission level: 𝟏
+
+# GAME
+~text2048
+Aliases: ['2048', 'text_2048', 'text2048']
+Effect: Plays a game of 2048 using reactions.
+Usage: ~text2048 <board_size[4]> <verbose(?v)> <special_tiles(?s)> <public(?p)> <insanity_mode(?i)> <special_controls(?c)> <easy_mode(?e)>
+Required permission level: 𝟎
+
+# VOICE
+
+Commands for **𝓽𝔁𝓲𝓷** in <#683631635589365803> in category **voice**:
+
+```xml
+~queue
+Aliases: ['q', 'play', 'playing', 'np', 'p', 'queue']
+Effect: Shows the music queue, or plays a song in voice.
+Usage: ~queue <link[]> <verbose(?v)> <hide(?h)>
+Required permission level: 𝟎```
+```xml
+~playlist
+Aliases: ['defaultplaylist', 'pl', 'playlist']
+Effect: Shows, appends, or removes from the default playlist.
+Usage: ~playlist <link[]> <remove(?d)> <verbose(?v)>
+Required permission level: 𝟎```
+```xml
+~join
+Aliases: ['summon', 'connect', 'join']
+Effect: Summons the bot into a voice channel.
+Usage: ~join 
+Required permission level: 𝟎```
+```xml
+~leave
+Aliases: ['quit', 'dc', 'disconnect', 'leave']
+Effect: Leaves a voice channel.
+Usage: ~leave 
+Required permission level: 𝟏```
+```xml
+~remove
+Aliases: ['rem', 'skip', 's', 'remove']
+Effect: Removes an entry from the voice channel queue.
+Usage: ~remove <0:queue_position[0]> <force(?f)> <vote(?v)> <hide(?h)>
+Required permission level: 𝟎```
+```xml
+~pause
+Aliases: ['resume', 'unpause', 'stop', 'pause']
+Effect: Pauses or resumes audio playing.
+Usage: ~pause 
+Required permission level: 𝟏```
+```xml
+~seek
+Aliases: ['seek']
+Effect: Seeks to a position in the current audio file.
+Usage: ~seek <position[0]>
+Required permission level: 𝟏```
+```xml
+~dump
+Aliases: ['dump']
+Effect: Dumps or loads the currently playing audio queue state.
+Usage: ~dump <data{attached_file}> <append(?a)> <hide(?h)>
+Required permission level: 𝟏```
+```xml
+~volume
+Aliases: ['vol', 'audio', 'v', 'opt', 'set', 'volume']
+Effect: Changes the current audio settings for this server.
+Usage: ~volume <value[]> <volume()(?v)> <speed(?s)> <pitch(?p)> <bassboost(?b)> <reverb(?r)> <chorus(?c)> <loop(?l)> <shuffle(?x)> <quiet(?q)> <disable_all(?d)>
+Required permission level: 𝟎```
+```xml
+~randomize
+Aliases: ['shuffle', 'randomize']
+Effect: Shuffles the audio queue.
+Usage: ~randomize 
+Required permission level: 𝟏```
+```xml
+~unmute
+Aliases: ['unmuteall', 'unmute']
+Effect: Disables server mute for all members.
+Usage: ~unmute 
+Required permission level: 𝟐```
+```xml
+~player
+Aliases: ['player']
+Effect: Creates an auto-updating virtual audio player for the current server.
+Usage: ~player <verbose(?v)> <controllable(?c)> <disable(?d)>
+Required permission level: 𝟎```
