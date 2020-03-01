@@ -212,75 +212,87 @@ Required permission level: 𝟎
 Aliases: ['q', 'play', 'playing', 'np', 'p', 'queue']
 Effect: Shows the music queue, or plays a song in voice.
 Usage: ~queue <link[]> <verbose(?v)> <hide(?h)>
-Required permission level: 𝟎```
+Required permission level: 𝟎
+```
 ```xml
 ~playlist
 Aliases: ['defaultplaylist', 'pl', 'playlist']
 Effect: Shows, appends, or removes from the default playlist.
 Usage: ~playlist <link[]> <remove(?d)> <verbose(?v)>
-Required permission level: 𝟎```
+Required permission level: 𝟎
+```
 ```xml
 ~join
 Aliases: ['summon', 'connect', 'join']
 Effect: Summons the bot into a voice channel.
 Usage: ~join 
-Required permission level: 𝟎```
+Required permission level: 𝟎
+```
 ```xml
 ~leave
 Aliases: ['quit', 'dc', 'disconnect', 'leave']
 Effect: Leaves a voice channel.
 Usage: ~leave 
-Required permission level: 𝟏```
+Required permission level: 𝟏
+```
 ```xml
 ~remove
 Aliases: ['rem', 'skip', 's', 'remove']
 Effect: Removes an entry from the voice channel queue.
 Usage: ~remove <0:queue_position[0]> <force(?f)> <vote(?v)> <hide(?h)>
-Required permission level: 𝟎```
+Required permission level: 𝟎
+```
 ```xml
 ~pause
 Aliases: ['resume', 'unpause', 'stop', 'pause']
 Effect: Pauses or resumes audio playing.
 Usage: ~pause 
-Required permission level: 𝟏```
+Required permission level: 𝟏
+```
 ```xml
 ~seek
 Aliases: ['seek']
 Effect: Seeks to a position in the current audio file.
 Usage: ~seek <position[0]>
-Required permission level: 𝟏```
+Required permission level: 𝟏
+```
 ```xml
 ~dump
 Aliases: ['dump']
 Effect: Dumps or loads the currently playing audio queue state.
 Usage: ~dump <data{attached_file}> <append(?a)> <hide(?h)>
-Required permission level: 𝟏```
+Required permission level: 𝟏
+```
 ```xml
 ~volume
 Aliases: ['vol', 'audio', 'v', 'opt', 'set', 'volume']
 Effect: Changes the current audio settings for this server.
 Usage: ~volume <value[]> <volume()(?v)> <speed(?s)> <pitch(?p)> <bassboost(?b)> <reverb(?r)> <chorus(?c)> <loop(?l)> <shuffle(?x)> <quiet(?q)> <disable_all(?d)>
-Required permission level: 𝟎```
+Required permission level: 𝟎
+```
 ```xml
 ~randomize
 Aliases: ['shuffle', 'randomize']
 Effect: Shuffles the audio queue.
 Usage: ~randomize 
-Required permission level: 𝟏```
+Required permission level: 𝟏
+```
 ```xml
 ~unmute
 Aliases: ['unmuteall', 'unmute']
 Effect: Disables server mute for all members.
 Usage: ~unmute 
-Required permission level: 𝟐```
+Required permission level: 𝟐
+```
 ```xml
 ~player
 Aliases: ['player']
 Effect: Creates an auto-updating virtual audio player for the current server.
 Usage: ~player <verbose(?v)> <controllable(?c)> <disable(?d)>
-Required permission level: 𝟎```
+Required permission level: 𝟎
+```
 
-#CAVE_STORY
+# CAVE_STORY
 ```xml
 ~cs_org2xm
 Aliases: ['org2xm', 'convert_org', 'cs_org2xm']
