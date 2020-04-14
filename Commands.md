@@ -71,13 +71,13 @@ Level: [2]
 ```ini
 ~Restart
 Aliases: Shutdown
-Effect: Restarts or shuts down Miza
+Effect: Restarts or shuts down Miza.
 Usage: ~Restart 
 Level: [nan]
 
 ~Execute
 Aliases: Exec, Eval
-Effect: Causes all messages in the current channel to be executed as python code on Miza WARNING: DO NOT ALLOW UNTRUSTED USERS TO POST IN CHANNEL.
+Effect: Causes all messages in the current channel to be executed as python code on Miza. WARNING: DO NOT ALLOW UNTRUSTED USERS TO POST IN CHANNEL.
 Usage: ~Execute <enable(?e)> <disable(?d)>
 Level: [nan]
 
