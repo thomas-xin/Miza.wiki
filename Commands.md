@@ -20,7 +20,7 @@ Level: [0~3]
 
 ~Prefix
 Aliases: ChangePrefix
-Effect: Shows or changes the prefix for Miza's commands for this server.
+Effect: Shows or changes the prefix for ⟨MIZA⟩'s commands for this server.
 Usage: ~Prefix <prefix[]> <default(?d)>
 Level: [0~3]
 
@@ -71,19 +71,19 @@ Level: [2]
 ```ini
 ~Restart
 Aliases: Shutdown
-Effect: Restarts or shuts down Miza.
+Effect: Restarts or shuts down ⟨MIZA⟩.
 Usage: ~Restart 
 Level: [nan]
 
 ~Execute
 Aliases: Exec, Eval
-Effect: Causes all messages in the current channel to be executed as python code on Miza. WARNING: DO NOT ALLOW UNTRUSTED USERS TO POST IN CHANNEL.
+Effect: Causes all messages in the current channel to be executed as python code on ⟨MIZA⟩. WARNING: DO NOT ALLOW UNTRUSTED USERS TO POST IN CHANNEL.
 Usage: ~Execute <enable(?e)> <disable(?d)>
 Level: [nan]
 
 ~Suspend
 Aliases: Block, Blacklist
-Effect: Prevents a user from accessing Miza's commands. Overrides <perms>.
+Effect: Prevents a user from accessing ⟨MIZA⟩'s commands. Overrides <perms>.
 Usage: ~Suspend <0:user> <1:value[]>
 Level: [nan]
 ```
@@ -185,31 +185,31 @@ Level: [3]
 
 ~Dogpile
 Aliases: 
-Effect: Causes Miza to automatically imitate users when 3+ of the same messages are posted in a row.
+Effect: Causes ⟨MIZA⟩ to automatically imitate users when 3+ of the same messages are posted in a row.
 Usage: ~Dogpile <enable(?e)> <disable(?d)>
 Level: [2]
 
 ~React
 Aliases: AutoReact
-Effect: Causes Miza to automatically assign a reaction to messages containing the substring.
+Effect: Causes ⟨MIZA⟩ to automatically assign a reaction to messages containing the substring.
 Usage: ~React <0:react_to[]> <1:react_data[]> <disable(?d)>
 Level: [2]
 
 ~UserLog
 Aliases: 
-Effect: Causes Miza to log user events from the server, in the current channel.
+Effect: Causes ⟨MIZA⟩ to log user events from the server, in the current channel.
 Usage: ~UserLog <enable(?e)> <disable(?d)>
 Level: [3]
 
 ~MessageLog
 Aliases: 
-Effect: Causes Miza to log message events from the server, in the current channel.
+Effect: Causes ⟨MIZA⟩ to log message events from the server, in the current channel.
 Usage: ~MessageLog <enable(?e)> <disable(?d)>
 Level: [3]
 
 ~FileLog
 Aliases: 
-Effect: Causes Miza to log deleted files from the server, in the current channel.
+Effect: Causes ⟨MIZA⟩ to log deleted files from the server, in the current channel.
 Usage: ~FileLog <enable(?e)> <disable(?d)>
 Level: [3]
 ```
