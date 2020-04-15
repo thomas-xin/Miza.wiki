@@ -166,9 +166,22 @@
 [Level] 3+
 
 ~RoleGiver
-[Aliases] Verifier, AutoRole, RoleGiver
+[Aliases] Verifier, RoleGiver
 [Effect] Adds an automated role giver to the current channel.
 [Usage] ~RoleGiver <0:react_to[]> <1:role[]> <delete_messages(?x)> <disable(?d)>
+[Level] 3+
+
+~AutoRole
+[Aliases] InstaRole, AutoRole
+[Effect] Causes any new user joining the server to automatically gain the targeted role.
+Input multiple roles to create a randomized role giver.
+[Usage] ~AutoRole <role[]> <disable(?d)> <update_all(?x)>
+[Level] 3+
+
+~RolePreserver
+[Aliases] StickyRoles, RolePreserver
+[Effect] Causes Miza to save roles for all users, and re-add them when they leave and rejoin.
+[Usage] ~RolePreserver <enable(?e)> <disable(?d)>
 [Level] 3+
 
 ~Lockdown
@@ -182,18 +195,6 @@
 [Effect] Saves a number of messages in a channel, as well as their contents, to a .txt file.
 [Usage] ~SaveChannel <0:channel{current}> <1:message_limit[4096]>
 [Level] 3
-
-~Dogpile
-[Aliases] Dogpile
-[Effect] Causes Miza to automatically imitate users when 3+ of the same messages are posted in a row.
-[Usage] ~Dogpile <enable(?e)> <disable(?d)>
-[Level] 2
-
-~React
-[Aliases] AutoReact, React
-[Effect] Causes Miza to automatically assign a reaction to messages containing the substring.
-[Usage] ~React <0:react_to[]> <1:react_data[]> <disable(?d)>
-[Level] 2
 
 ~UserLog
 [Aliases] UserLog
@@ -356,6 +357,12 @@
 [Effect] Plays a game of 2048 using reactions.
 [Usage] ~Text2048 <board_size[4]>  <show_debug(?z)> <special_tiles(?s)> <public(?p)> <insanity_mode(?i)> <special_controls(?c)> <easy_mode(?e)>
 [Level] 0
+
+~Dogpile
+[Aliases] Dogpile
+[Effect] Causes Miza to automatically imitate users when 3+ of the same messages are posted in a row.
+[Usage] ~Dogpile <enable(?e)> <disable(?d)>
+[Level] 2
 
 ~MathQuiz
 [Aliases] MathTest, MathQuiz
