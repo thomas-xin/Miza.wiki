@@ -388,14 +388,14 @@ Input multiple roles to create a randomized role giver.
 [Usage] ~Mimic <0:prefix> <1:user[]> <1:name[]> <2:url[]> <disable(?d)>
 [Level] 0
 
-~RPSend
-[Aliases] MimicSend, PluralSend, RPSend
+~MimicSend
+[Aliases] RPSend, PluralSend, MimicSend
 [Effect] Sends a message using a webhook mimic, to the target channel.
 [Usage] ~RPSend <0:mimic> <1:channel> <2:string>
 [Level] 0
 ```
 
-## CAVE_STORY
+### CAVE_STORY (non-standard) 
 ```ini
 ~CS_org2xm
 [Aliases] CS_o2x, Org2xm, Convert_org, CS_org2xm
