@@ -504,7 +504,7 @@ Input multiple roles to create a randomized role giver.
 [Level] 0
 ```
 
-## NSFW
+### NSFW (non-standard) 
 ```ini
 ~Neko
 [Aliases] Neko
