@@ -230,19 +230,19 @@ Input multiple roles to create a randomized role giver.
 ## VOICE
 ```ini
 ~Queue
-[Aliases] Q, Play, P, Queue
+[Aliases] Q, Play, Enqueue, P, Queue
 [Effect] Shows the music queue, or plays a song in voice.
 [Usage] ~Queue <search_link[]> <verbose(?v)> <hide(?h)> <force(?f)> <budge(?b)>
 [Level] 0
 
 ~Playlist
-[Aliases] DefaultPlaylist, PL, Playlist
+[Aliases] Default_Playlist, PL, Playlist
 [Effect] Shows, appends, or removes from the default playlist.
 [Usage] ~Playlist <search_link[]> <remove(?d)> <verbose(?v)>
 [Level] 0~2
 
 ~Connect
-[Aliases] Summon, Join, DC, Disconnect, Move, Reconnect, Connect
+[Aliases] Summon, Join, DC, Disconnect, FuckOff, Move, Reconnect, Connect
 [Effect] Summons the bot into a voice channel.
 [Usage] ~Connect <channel{curr}(0)>
 [Level] 0
@@ -266,7 +266,7 @@ Input multiple roles to create a randomized role giver.
 [Level] 0~1
 
 ~Dump
-[Aliases] Save, Load, Dujmpö, Dump
+[Aliases] Save, Load, Dump
 [Effect] Saves or loads the currently playing audio queue state.
 [Usage] ~Dump <data{attached_file}> <append(?a)> <hide(?h)>
 [Level] 0~1
