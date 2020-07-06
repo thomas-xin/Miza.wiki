@@ -6,6 +6,12 @@
 [Usage] ~Help <command{all}> <category{all}> <verbose(?v)>
 [Level] -inf
 
+~Hello
+[Aliases] Hi, 👋, 'sup, Hey, Greetings, Welcome, Bye, Cya, Goodbye, Hello
+[Effect] Sends a waving emoji. Useful for checking whether the bot is online.
+[Usage] ~Hello 
+[Level] 0
+
 ~Perms
 [Aliases] ChangePerms, Perm, ChangePerm, Permissions, Perms
 [Effect] Shows or changes a user's permission level.
@@ -37,15 +43,15 @@
 [Level] 0
 
 ~Info
-[Aliases] UserInfo, ServerInfo, WhoIs, Info
+[Aliases] UserInfo, ServerInfo, WhoIs, Profile, Info
 [Effect] Shows information about the target user or server.
 [Usage] ~Info <user> <verbose(?v)>
 [Level] 0
 
-~Hello
-[Aliases] Hi, 👋, 'sup, Hey, Greetings, Welcome, Bye, Cya, Goodbye, Hello
-[Effect] Sends a waving emoji. Useful for checking whether the bot is online.
-[Usage] ~Hello 
+~Activity
+[Aliases] Recent, Log, Activity
+[Effect] Shows recent Discord activity for the targeted user.
+[Usage] ~Activity <user> <verbose(?v)>
 [Level] 0
 
 ~Status
@@ -54,44 +60,17 @@
 [Usage] ~Status 
 [Level] 0
 
+~Invite
+[Aliases] OAuth, InviteBot, InviteLink, Invite
+[Effect] Sends a link to Miza's homepage and invite code.
+[Usage] ~Invite 
+[Level] 0
+
 ~Reminder
-[Aliases] RemindMe, Reminders, Remind, Reminder
+[Aliases] Announcement, Announcements, Announce, RemindMe, Reminders, Remind, Reminder
 [Effect] Sets a reminder for a certain date and time.
 [Usage] ~Reminder <1:message> <0:time> <disable(?d)>
 [Level] 0
-
-~Announcement
-[Aliases] Announce, Announcements, Announcement
-[Effect] Sets an announcement in the current channel for a certain date and time.
-[Usage] ~Announcement <1:message> <0:time> <disable(?d)>
-[Level] 2
-```
-
-## OWNER
-```ini
-~Restart
-[Aliases] Shutdown, Reload, Reboot, Restart
-[Effect] Restarts, reloads, or shuts down Miza, with an optional delay.
-[Usage] ~Restart 
-[Level] nan
-
-~Execute
-[Aliases] Exec, Eval, Execute
-[Effect] Causes all messages by the bot owner in the current channel to be executed as python code on Miza.
-[Usage] ~Execute <enable(?e)> <disable(?d)>
-[Level] nan
-
-~Suspend
-[Aliases] Block, Blacklist, Suspend
-[Effect] Prevents a user from accessing Miza's commands. Overrides <perms>.
-[Usage] ~Suspend <0:user> <1:value[]>
-[Level] nan
-
-~Trust
-[Aliases] Untrust, Trust
-[Effect] Adds or removes a server from the bot's trusted server list.
-[Usage] ~Trust <server_id(curr)(?a)> <enable(?e)> <disable(?d)>
-[Level] nan
 ```
 
 ## STRING
@@ -151,9 +130,15 @@
 [Level] 0
 
 ~Time
-[Aliases] UTC, GMT, Time
+[Aliases] UTC, GMT, T, Time
 [Effect] Shows the current time in a certain timezone.
 [Usage] ~Time <offset_hours[0]>
+[Level] 0
+
+~Follow
+[Aliases] FollowURL, Redirect, Follow
+[Effect] Follows a discord message link and/or finds URLs in a string.
+[Usage] ~Follow 
 [Level] 0
 
 ~UrbanDictionary
@@ -170,6 +155,12 @@
 [Effect] Deletes a number of messages from a certain user in current channel.
 [Usage] ~Purge <1:user{bot}(?a)> <0:count[1]> <hide(?h)>
 [Level] 3
+
+~Ban
+[Aliases] Bans, Unban, Ban
+[Effect] Bans a user for a certain amount of time, with an optional reason.
+[Usage] ~Ban <0:user> <1:time[]> <2:reason[]> <hide(?h)> <debug(?z)>
+[Level] 3+
 
 ~RoleGiver
 [Aliases] Verifier, RoleGiver
@@ -219,12 +210,6 @@ Input multiple roles to create a randomized role giver.
 [Effect] Causes Miza to log deleted files from the server, in the current channel.
 [Usage] ~FileLog <enable(?e)> <disable(?d)>
 [Level] 3
-
-~Ban
-[Aliases] Bans, Unban, Ban
-[Effect] Bans a user for a certain amount of time, with an optional reason.
-[Usage] ~Ban <0:user> <1:time[]> <2:reason[]> <hide(?h)>
-[Level] 3+
 ```
 
 ## VOICE
@@ -232,17 +217,17 @@ Input multiple roles to create a randomized role giver.
 ~Queue
 [Aliases] Q, Play, Enqueue, P, Queue
 [Effect] Shows the music queue, or plays a song in voice.
-[Usage] ~Queue <search_link[]> <verbose(?v)> <hide(?h)> <force(?f)> <budge(?b)>
+[Usage] ~Queue <search_link[]> <verbose(?v)> <hide(?h)> <force(?f)> <budge(?b)> <debug(?z)>
 [Level] 0
 
 ~Playlist
-[Aliases] Default_Playlist, PL, Playlist
+[Aliases] DefaultPlaylist, PL, Playlist
 [Effect] Shows, appends, or removes from the default playlist.
-[Usage] ~Playlist <search_link[]> <remove(?d)> <verbose(?v)>
+[Usage] ~Playlist <search_link[]> <remove(?d)> <debug(?z)>
 [Level] 0~2
 
 ~Connect
-[Aliases] Summon, Join, DC, Disconnect, FuckOff, Move, Reconnect, Connect
+[Aliases] Summon, Join, DC, Disconnect, Leave, Move, Reconnect, Connect
 [Effect] Summons the bot into a voice channel.
 [Usage] ~Connect <channel{curr}(0)>
 [Level] 0
@@ -272,7 +257,7 @@ Input multiple roles to create a randomized role giver.
 [Level] 0~1
 
 ~AudioSettings
-[Aliases] Volume, Speed, Pitch, Pan, BassBoost, Reverb, Compressor, Chorus, NightCore, Resample, LoopQueue, LoopOne, Repeat, ShuffleQueue, Quiet, Reset, Stay, AudioSettings
+[Aliases] Volume, Speed, Pitch, Pan, BassBoost, Reverb, Compressor, Chorus, NightCore, Resample, LoopQueue, Repeat, ShuffleQueue, Quiet, Reset, Stay, AudioSettings
 [Effect] Changes the current audio settings for this server.
 [Usage] ~AudioSettings <value[]> <volume()(?v)> <speed(?s)> <pitch(?p)> <pan(?e)> <bassboost(?b)> <reverb(?r)> <compressor(?c)> <chorus(?u)> <nightcore(?n)> <loop(?l)> <repeat(?1)> <shuffle(?x)> <quiet(?q)> <stay(?t)> <disable_all(?d)> <hide(?h)>
 [Level] 0~1
@@ -331,14 +316,26 @@ Input multiple roles to create a randomized role giver.
 ~IMG
 [Aliases] IMG
 [Effect] Sends an image in the current chat from a list.
-[Usage] ~IMG <tags[]> <url[]> <verbose(?v)> <random(?r)> <add(?a)> <delete(?d)> <hide(?h)>
+[Usage] ~IMG <tags[]> <url[]> <verbose(?v)> <random(?r)> <add(?a)> <delete(?d)> <hide(?h)> <debug(?z)>
 [Level] 0~2
+
+~React
+[Aliases] AutoReact, React
+[Effect] Causes Miza to automatically assign a reaction to messages containing the substring.
+[Usage] ~React <0:react_to[]> <1:react_data[]> <disable(?d)> <debug(?z)>
+[Level] 2
 
 ~CreateEmoji
 [Aliases] EmojiCreate, EmojiCopy, CopyEmoji, Emoji, CreateEmoji
 [Effect] Creates a custom emoji from a URL or attached file.
 [Usage] ~CreateEmoji <1:name> <0:url{attached_file}>
 [Level] 2
+
+~Char2Emoj
+[Aliases] C2E, Char2Emoj
+[Effect] Makes emoji blocks using a string.
+[Usage] ~Char2Emoj <0:string> <1:emoji_1> <2:emoji_2>
+[Level] 0
 
 ~Saturate
 [Aliases] Saturation, ImageSaturate, Saturate
@@ -406,18 +403,6 @@ Input multiple roles to create a randomized role giver.
 [Usage] ~Blend <0:url1{attached_file}> <1:url2{attached_file}> <2:operation[replace](?l)> <3:opacity[1]>
 [Level] 0
 
-~React
-[Aliases] AutoReact, React
-[Effect] Causes Miza to automatically assign a reaction to messages containing the substring.
-[Usage] ~React <0:react_to[]> <1:react_data[]> <disable(?d)>
-[Level] 2
-
-~Char2Emoj
-[Aliases] C2E, Char2Emoj
-[Effect] Makes emoji blocks using a string.
-[Usage] ~Char2Emoj <0:string> <1:emoji_1> <2:emoji_2>
-[Level] 0
-
 ~Cat
 [Aliases] Cat
 [Effect] Pulls a random image from thecatapi.com, api.alexflipnote.dev/cats, or cdn.nekos.life/meow, and embeds it.
@@ -429,6 +414,12 @@ Input multiple roles to create a randomized role giver.
 [Effect] Pulls a random image from api.alexflipnote.dev/dogs or images.dog.ceo and embeds it.
 [Usage] ~Dog <verbose(?v)>
 [Level] 0
+
+~_8Ball
+[Aliases] _8Ball
+[Effect] Pulls a random image from cdn.nekos.life/8ball, and embeds it.
+[Usage] ~_8Ball 
+[Level] 0
 ```
 
 ## GAME
@@ -439,28 +430,16 @@ Input multiple roles to create a randomized role giver.
 [Usage] ~Text2048 <board_size[4]>  <show_debug(?z)> <special_tiles(?s)> <public(?p)> <insanity_mode(?i)> <special_controls(?c)> <easy_mode(?e)>
 [Level] 0
 
-~Dogpile
-[Aliases] Dogpile
-[Effect] Causes Miza to automatically imitate users when 3+ of the same messages are posted in a row.
-[Usage] ~Dogpile <enable(?e)> <disable(?d)>
-[Level] 2
-
-~MathQuiz
-[Aliases] MathTest, MathQuiz
-[Effect] Starts a math quiz in the current channel.
-[Usage] ~MathQuiz <mode(easy)(hard)> <disable(?d)>
-[Level] 1
-
 ~MimicConfig
 [Aliases] PluralConfig, RPConfig, MimicConfig
 [Effect] Modifies an existing webhook mimic's attributes.
-[Usage] ~MimicConfig <0:mimic_id> <1:option(prefix)(name)(avatar)(description)(gender)(birthday)[]> <2:new>
+[Usage] ~MimicConfig <0:mimic_id> <1:option(prefix)(name[])(avatar)(description)(gender)(birthday)> <2:new>
 [Level] 0
 
 ~Mimic
 [Aliases] RolePlay, Plural, RP, RPCreate, Mimic
 [Effect] Spawns a webhook mimic with an optional username and icon URL, or lists all mimics with their respective prefixes.
-[Usage] ~Mimic <0:prefix> <1:user[]> <1:name[]> <2:url[]> <disable(?d)>
+[Usage] ~Mimic <0:prefix> <1:user[]> <1:name[]> <2:url[]> <disable(?d)> <debug(?z)>
 [Level] 0
 
 ~MimicSend
@@ -468,53 +447,4 @@ Input multiple roles to create a randomized role giver.
 [Effect] Sends a message using a webhook mimic, to the target channel.
 [Usage] ~MimicSend <0:mimic> <1:channel> <2:string>
 [Level] 0
-```
-
-### CAVE_STORY (non-standard) 
-```ini
-~CS_mem2flag
-[Aliases] CS_m2f, CS_mem2flag
-[Effect] Returns a sequence of Cave Story TSC commands to set a certain memory address to a certain value.
-[Usage] ~CS_mem2flag <0:address> <1:value[1]>
-[Level] 0
-
-~CS_hex2xml
-[Aliases] CS_h2x, CS_hex2xml
-[Effect] Converts a given Cave Story hex patch to an xml file readable by Booster's Lab.
-[Usage] ~CS_hex2xml <hex_data>
-[Level] 0
-
-~CS_npc
-[Aliases] CS_npc
-[Effect] Searches the Cave Story NPC list for an NPC by name or ID.
-[Usage] ~CS_npc <query> <condensed(?c)>
-[Level] 0
-
-
-~CS_tsc
-[Aliases] CS_tsc
-[Effect] Searches the Cave Story OOB flags list for a memory variable.
-[Usage] ~CS_tsc <query> <condensed(?c)>
-[Level] 0
-
-~CS_mod
-[Aliases] CS_search, CS_mod
-[Effect] Searches the Doukutsu Club and Cave Story Tribute Site Forums for an item.
-[Usage] ~CS_mod <query>
-[Level] 0
-```
-
-### NSFW (non-standard) 
-```ini
-~Neko
-[Aliases] Neko
-[Effect] Pulls a random image from nekos.life and embeds it.
-[Usage] ~Neko <tags[neko]> <random(?r)> <verbose(?v)> <list(?l)>
-[Level] 0
-
-~Lewd
-[Aliases] nsfw, Lewd
-[Effect] Pulls a random image from a search on Rule34 and e621, and embeds it.
-[Usage] ~Lewd <query> <verbose(?v)>
-[Level] 1
 ```
