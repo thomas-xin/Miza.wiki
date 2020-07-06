@@ -448,3 +448,5 @@ Input multiple roles to create a randomized role giver.
 [Usage] ~MimicSend <0:mimic> <1:channel> <2:string>
 [Level] 0
 ```
+
+[Miscellaneous Commands](https://github.com/thomas-xin/Miza/wiki/Non-Standard-Commands)
