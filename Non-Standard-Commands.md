@@ -63,3 +63,5 @@
 [Usage] ~Lewd <query> <verbose(?v)>
 [Level] 1
 ```
+
+[Main Commands](https://github.com/thomas-xin/Miza/wiki/Commands)
