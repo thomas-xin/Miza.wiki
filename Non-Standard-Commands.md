@@ -64,4 +64,4 @@
 [Level] 1
 ```
 
-[Main Commands](https://github.com/thomas-xin/Miza/wiki/Commands)
+[Standard Commands](https://github.com/thomas-xin/Miza/wiki/Commands)
