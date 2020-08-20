@@ -1,5 +1,5 @@
 ## MAIN
-```ini
+```
 ~Help
 [Aliases] ?, Help
 [Effect] Shows a list of usable commands, or gives a detailed description of a command.
@@ -15,7 +15,7 @@
 ~Perms
 [Aliases] ChangePerms, Perm, ChangePerm, Permissions, Perms
 [Effect] Shows or changes a user's permission level.
-[Usage] ~Perms <0:user{self}> <1:level[]> <hide(?h)>
+[Usage] ~Perms <0:*users{self}> <1:level[]> <hide(?h)>
 [Level] -inf
 
 ~EnabledCommands
@@ -39,13 +39,13 @@
 ~Avatar
 [Aliases] PFP, Icon, Avatar
 [Effect] Sends a link to the avatar of a user or server.
-[Usage] ~Avatar <user>
+[Usage] ~Avatar <*objects>
 [Level] 0
 
 ~Info
 [Aliases] UserInfo, ServerInfo, WhoIs, Profile, Info
 [Effect] Shows information about the target user or server.
-[Usage] ~Info <user> <verbose(?v)>
+[Usage] ~Info <*objects> <verbose(?v)>
 [Level] 0
 
 ~Activity
@@ -74,7 +74,7 @@
 ```
 
 ## STRING
-```ini
+```
 ~Translate
 [Aliases] TR, Translate
 [Effect] Translates a string into another language.
@@ -82,7 +82,7 @@
 [Level] 0
 
 ~Math
-[Aliases] PY, Sympy, M, Calc, Math
+[Aliases] M, PY, Sympy, Plot, Calc, Math
 [Effect] Evaluates a math formula.
 [Usage] ~Math <function> <verbose(?v)> <rationalize(?r)>
 [Level] 0
@@ -111,22 +111,34 @@
 [Usage] ~Time2ID <string>
 [Level] 0
 
+~SHA256
+[Aliases] SHA, SHA256
+[Effect] Computes the SHA256 hash of a string.
+[Usage] ~SHA256 <string>
+[Level] 0
+
 ~Fancy
 [Aliases] FancyText, Fancy
-[Effect] Creates a representation of a text string using unicode fonts.
+[Effect] Creates translations of a string using unicode fonts.
 [Usage] ~Fancy <string>
 [Level] 0
 
 ~Zalgo
 [Aliases] ZalgoText, Zalgo
-[Effect] Generates random accent symbols between characters in a text string.
+[Effect] Generates random combining accent symbols between characters in a string.
 [Usage] ~Zalgo <string>
 [Level] 0
 
 ~OwOify
-[Aliases] OwO, OwOify
-[Effect] owo-ifies text.
-[Usage] ~OwOify <string>
+[Aliases] UwU, OwO, UWUify, OwOify
+[Effect] Applies the owo/uwu text filter to a string.
+[Usage] ~OwOify <string> <aggressive(?a)> <basic(?b)>
+[Level] 0
+
+~AltCaps
+[Aliases] AltCaps
+[Effect] Alternates the capitalization on characters in a string.
+[Usage] ~AltCaps <string>
 [Level] 0
 
 ~Time
@@ -135,10 +147,22 @@
 [Usage] ~Time <offset_hours[0]>
 [Level] 0
 
+~TimeCalc
+[Aliases] TimeDifference, TimeCalc
+[Effect] Computes the difference between two times, or the Unix timestamp of a datetime string.
+[Usage] ~TimeCalc <0:time1> <1:time2[0]>
+[Level] 0
+
 ~Follow
-[Aliases] FollowURL, Redirect, Follow
+[Aliases] follow_url, Redirect, Follow
 [Effect] Follows a discord message link and/or finds URLs in a string.
 [Usage] ~Follow 
+[Level] 0
+
+~Match
+[Aliases] RE, RegEx, RexExp, GREP, Match
+[Effect] matches two strings using Linux-style RegExp, or computes the match ratio of two strings.
+[Usage] ~Match 
 [Level] 0
 
 ~UrbanDictionary
@@ -149,17 +173,17 @@
 ```
 
 ## ADMIN
-```ini
+```
 ~Purge
 [Aliases] Del, Delete, Purge
 [Effect] Deletes a number of messages from a certain user in current channel.
-[Usage] ~Purge <1:user{bot}(?a)> <0:count[1]> <hide(?h)>
+[Usage] ~Purge <1:*users{bot}{everyone(?a)}> <0:count[1]> <hide(?h)>
 [Level] 3
 
 ~Ban
 [Aliases] Bans, Unban, Ban
 [Effect] Bans a user for a certain amount of time, with an optional reason.
-[Usage] ~Ban <0:user> <1:time[]> <2:reason[]> <hide(?h)> <debug(?z)>
+[Usage] ~Ban <0:*users> <1:time[]> <2:reason[]> <hide(?h)> <debug(?z)>
 [Level] 3+
 
 ~RoleGiver
@@ -170,8 +194,7 @@
 
 ~AutoRole
 [Aliases] InstaRole, AutoRole
-[Effect] Causes any new user joining the server to automatically gain the targeted role.
-Input multiple roles to create a randomized role giver.
+[Effect] Causes any new user joining the server to automatically gain the targeted role. Input multiple roles to create a randomized role giver.
 [Usage] ~AutoRole <role[]> <disable(?d)> <update_all(?x)>
 [Level] 3+
 
@@ -194,8 +217,8 @@ Input multiple roles to create a randomized role giver.
 [Level] 3
 
 ~UserLog
-[Aliases] UserLog
-[Effect] Causes Miza to log user events from the server, in the current channel.
+[Aliases] MemberLog, UserLog
+[Effect] Causes Miza to log user and member events from the server, in the current channel.
 [Usage] ~UserLog <enable(?e)> <disable(?d)>
 [Level] 3
 
@@ -213,11 +236,11 @@ Input multiple roles to create a randomized role giver.
 ```
 
 ## VOICE
-```ini
+```
 ~Queue
-[Aliases] Q, Play, Enqueue, P, Queue
+[Aliases] P, Q, Play, Enqueue, Queue
 [Effect] Shows the music queue, or plays a song in voice.
-[Usage] ~Queue <search_link[]> <verbose(?v)> <hide(?h)> <force(?f)> <budge(?b)> <debug(?z)>
+[Usage] ~Queue <*search_links[]> <verbose(?v)> <hide(?h)> <force(?f)> <budge(?b)> <debug(?z)>
 [Level] 0
 
 ~Playlist
@@ -233,7 +256,7 @@ Input multiple roles to create a randomized role giver.
 [Level] 0
 
 ~Skip
-[Aliases] Remove, Rem, S, SK, ClearQueue, Clear, CQ, Skip
+[Aliases] S, SK, CQ, Remove, Rem, ClearQueue, Clear, Skip
 [Effect] Removes an entry or range of entries from the voice channel queue.
 [Usage] ~Skip <0:queue_position[0]> <force(?f)> <vote(?v)> <hide(?h)>
 [Level] 0~1
@@ -253,7 +276,7 @@ Input multiple roles to create a randomized role giver.
 ~Dump
 [Aliases] Save, Load, Dump
 [Effect] Saves or loads the currently playing audio queue state.
-[Usage] ~Dump <data{attached_file}> <append(?a)> <hide(?h)>
+[Usage] ~Dump <data{attached_file}> <song_positions(?x)> <append(?a)> <hide(?h)>
 [Level] 0~1
 
 ~AudioSettings
@@ -271,7 +294,7 @@ Input multiple roles to create a randomized role giver.
 ~Shuffle
 [Aliases] Shuffle
 [Effect] Shuffles the audio queue.
-[Usage] ~Shuffle <hide(?h)>
+[Usage] ~Shuffle <force(?f)> <hide(?h)>
 [Level] 0~1
 
 ~Reverse
@@ -312,7 +335,7 @@ Input multiple roles to create a randomized role giver.
 ```
 
 ## IMAGE
-```ini
+```
 ~IMG
 [Aliases] IMG
 [Effect] Sends an image in the current chat from a list.
@@ -397,6 +420,12 @@ Input multiple roles to create a randomized role giver.
 [Usage] ~Magik <0:url{attached_file}>
 [Level] 0
 
+~Fill
+[Aliases] ImageFill, FillChannel, FillImage, Fill
+[Effect] Fills an optional amount of channels in the target image with an optional value.
+[Usage] ~Fill <0:url{attached_file}> <1*:channels(r)(g)(b)(c)(m)(y)(h)(s)(v)(a)> <-1:value[0]>
+[Level] 0
+
 ~Blend
 [Aliases] ImageBlend, ImageOP, Blend
 [Effect] Combines the two supplied images, using an optional blend operation.
@@ -411,23 +440,23 @@ Input multiple roles to create a randomized role giver.
 
 ~Dog
 [Aliases] Dog
-[Effect] Pulls a random image from api.alexflipnote.dev/dogs or images.dog.ceo and embeds it.
+[Effect] Pulls a random image from images.dog.ceo, api.alexflipnote.dev/dogs, or cdn.nekos.life/woof, and embeds it.
 [Usage] ~Dog <verbose(?v)>
 [Level] 0
 
-~_8Ball
-[Aliases] _8Ball
+~8Ball
+[Aliases] 8Ball
 [Effect] Pulls a random image from cdn.nekos.life/8ball, and embeds it.
 [Usage] ~_8Ball 
 [Level] 0
 ```
 
 ## GAME
-```ini
+```
 ~Text2048
-[Aliases] 2048, Text_2048, Text2048
+[Aliases] 2048, Text2048
 [Effect] Plays a game of 2048 using reactions.
-[Usage] ~Text2048 <board_size[4]>  <show_debug(?z)> <special_tiles(?s)> <public(?p)> <insanity_mode(?i)> <special_controls(?c)> <easy_mode(?e)>
+[Usage] ~Text2048 <0*:dimension_sizes[4x4]> <1:dimension_count[2]> <special_tiles(?s)> <public(?p)> <insanity_mode(?i)> <easy_mode(?e)>
 [Level] 0
 
 ~MimicConfig
