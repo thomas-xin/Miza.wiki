@@ -1,5 +1,38 @@
+## OWNER
+```
+~Restart
+[Aliases] Shutdown, Reload, Unload, Reboot, Restart
+[Effect] Restarts, reloads, or shuts down Miza, with an optional delay.
+[Usage] ~Restart 
+[Level] nan
+
+~Execute
+[Aliases] Exec, Eval, Execute
+[Effect] Causes all messages by the bot owner in the current channel to be executed as python code on Miza.
+[Usage] ~Execute <type> <enable(?e)> <disable(?d)>
+[Level] nan
+
+~DownloadServer
+[Aliases] SaveServer, ServerDownload, DownloadServer
+[Effect] Downloads all posted messages in the target server into a sequence of .txt files.
+[Usage] ~DownloadServer <server_id(curr)>
+[Level] nan
+
+~Trust
+[Aliases] Untrust, Trust
+[Effect] Adds or removes a server from the bot's trusted server list.
+[Usage] ~Trust <server_id(curr)(?a)> <enable(?e)> <disable(?d)>
+[Level] nan
+
+~Suspend
+[Aliases] Block, Blacklist, Suspend
+[Effect] Prevents a user from accessing Miza's commands. Overrides <perms>.
+[Usage] ~Suspend <0:user> <1:value[]>
+[Level] nan
+```
+
 ## MISC
-```ini
+```
 ~CS_mem2flag
 [Aliases] CS_m2f, CS_mem2flag
 [Effect] Returns a sequence of Cave Story TSC commands to set a certain memory address to a certain value.
@@ -50,7 +83,7 @@
 ```
 
 ## NSFW
-```ini
+```
 ~Neko
 [Aliases] Neko
 [Effect] Pulls a random image from nekos.life and embeds it.
