@@ -1,3 +1,5 @@
+Note: The Command Wiki page has not been updated in a while, and has been deprecated. Use http://27.33.133.250:9801/mizatlas for an up-to-date and conveniently organized command help page.
+
 ## MAIN
 ```
 ~Help
