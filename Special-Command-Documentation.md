@@ -1,7 +1,4 @@
-# Special Command Documentation
-
-
-## Math
+# Math
 > ~math utilises the [SymPy](https://www.sympy.org) library running in concurrent subprocesses to perform calculations. It supports almost all SymPy features, making it an incredibly powerful command. By default it has a timeout limit of 24 seconds at which point subprocesses are automatically restarted, in order to protect the bot against malicious uses of the command. The numerical inputs of many other commands optionally accept any equation that may be evaluated to a real number via this command.
 
 ### Examples
@@ -108,7 +105,7 @@ ncr(20, 4) = 4845
 - This command is open to suggestions for more custom additions or integrations!
 
 
-## Reminder
+# Reminder
 > ~reminder is a powerful command that can be used to schedule messages in an embed at a certain point in the future.
 
 ### Examples
