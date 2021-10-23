@@ -13,7 +13,7 @@
 ### Desirable perms (improves experience to have)
 - `Manage webhooks` (allows Miza to stack multiple embeds in the same message when multiple people use commands at the same time, or a single user uses multiple commands at once. This can greatly speed up stacking embeds; for example, logging a role with 2000 members being removed will take well over half an hour for most bots, but with this permission Miza has a custom builtin feature to do it in under 2 minutes. Also used for other commands too, such as ~img, ~autoemoji and mimic)
 - `Attach files` (Miza will automatically use her own file host if this is disabled, but file attachments are native to Discord and thus much more accessible)
-- `Manage messages` (commands like ~purge obviously need to delete messages, but there are some less obvious cases, such as ~publish, ~autoemoji, ~mimic, ~say, ~img that function much better being able to delete the message from the user performing the command.
+- `Manage messages` (commands like ~purge obviously need to delete messages, but there are some less obvious cases, such as ~publish, ~autoemoji, ~mimic, ~say, ~img.
 - `Send messages in Threads` (required for Miza to operate in threads)
 
 ### Music features
