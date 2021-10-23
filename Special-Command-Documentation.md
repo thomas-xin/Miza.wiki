@@ -1,5 +1,5 @@
 # Math
-> ~math utilises the [SymPy](https://www.sympy.org) library running in concurrent subprocesses to perform calculations. It supports almost all SymPy features, making it an incredibly powerful command. By default it has a timeout limit of 24 seconds at which point subprocesses are automatically restarted, in order to protect the bot against malicious uses of the command. The numerical inputs of many other commands optionally accept any equation that may be evaluated to a real number via this command.
+> ~math utilises the [SymPy](https://www.sympy.org) library running in concurrent subprocesses to perform calculations. It supports almost all SymPy features, NumPy features, as well as several custom additions, making it an incredibly powerful command. By default it has a timeout limit of 24 seconds at which point subprocesses are automatically restarted, in order to protect the bot against malicious uses of the command. The numerical inputs of many other commands optionally accept any equation that may be evaluated to a real number via this command.
 
 ### Examples
 
@@ -61,11 +61,11 @@ x   3   45   945
 ```
 
 
-- SymPy is unable to find very large prime factors; Miza uses an implementation of [ECM/SIQS](https://www.alpertron.com.ar/ECM.HTM) in order to perform factorization of numbers 2^64 or higher.
+- SymPy is unable to find very large prime factors; Miza uses an implementation of [ECM/SIQS](https://www.alpertron.com.ar/ECM.HTM), compiled using `-O3` in order to perform factorization of numbers 2^64 or higher.
 
-~math factorize 1201353867969769697054927471068963908362569496107926782221031
+~math factorize 926624075136003096545328250804711150013986785341302199487213356671
 ```
-factorize 1201353867969769697054927471068963908362569496107926782221031 = [70517684572800905866524262709, 17036206949329404010906952706859]
+factorize 926624075136003096545328250804711150013986785341302199487213356671 = [682147664994066786270370071898073, 1358392211375615758890099570491927]
 ```
 
 
@@ -76,27 +76,65 @@ factorize 1201353867969769697054927471068963908362569496107926782221031 = [70517
 ![plot_atan](https://cdn.discordapp.com/attachments/320915703102177293/815403492373299200/1614477739417566.png)
 
 
+- Able to use NumPy arrays, which will default to using Sympy's Symbol as their data type. Most NumPy array functions are supported, including multi-dimensional matrix operations.
+
+~math array([0.9, 0.8], [0.1, 0.2]) @ array([0.9, 0.8], [0.1, 0.2]) @ array([0.9, 0.8], [0.1, 0.2])
+```
+array([0.9,0.8],[0.1,0.2])@array([0.9,0.8],[0.1,0.2])@array([0.9,0.8],[0.1,0.2]) = [[889/1000, 111/125], [111/1000, 14/125]]
+⎡889   111⎤
+⎢────  ───⎥
+⎢1000  125⎥
+⎢         ⎥
+⎢111    14⎥
+⎢────  ───⎥
+⎣1000  125⎦
+```
+
+~m std([6.26,6.23,6.34,6.26,6.24,6.32,6.26,6.30,6.35,6.28])
+```
+std([6.26,6.23,6.34,6.26,6.24,6.32,6.26,6.30,6.35,6.28]) = 0.039547439866570377023096004599049311060101564575088264603038624524976335121731679426234333322105190006337321094292526744914871829
+√391
+────
+500 
+```
+
+
 - Some additional custom functions:
 
-~math random(1, 6)
+~math random(1, 6) # randomiser
 ```
 random(1, 6) = 6
 ```
 
 
-~math brainfuck(--[------+<]-----.[----+<]-----.+++.+++[--+++<]-.)
+~math brainfuck(--[------+<]-----.[----+<]-----.+++.+++[--+++<]-.) # brainfuck interpreter
 ```
 brainfuck(--[------+<]-----.[----+<]-----.+++.+++[--+++<]-.) = bruh
 ```
 
 
-~math ncr(20, 4)
+~math predict_next([2, 10, 30, 68, 130]) # number sequence analyser
+```
+predict_next([2, 10, 30, 68, 130]) = 222
+```
+
+
+~math ncr(20, 4) # combinatoric math
 ```
 ncr(20, 4) = 4845
 ```
 
 
-~math plot_array([5, 9, 12, -1, 3])
+~m normcdf(0.015) # features replicated from MATLAB (not actually used as a backend)
+```
+normcdf(0.015) = 0.5059839098085622313559945968065538999733772181397131831462237785234884185900457339812876872297739877112041169683752824377648909
+            ⎛3∙√2⎞
+1 - 0.5∙erfc⎜────⎟
+            ⎝400 ⎠
+```
+
+
+~math plot_array([5, 9, 12, -1, 3]) # direct support for Matplotlib
 
 ![plot_array](https://cdn.discordapp.com/attachments/320915703102177293/815405611688525824/1614478245186992.png)
 
