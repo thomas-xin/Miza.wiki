@@ -30,5 +30,5 @@
 - `Manage nicknames` (required for ~nickpreserver)
 - `Ban members` (required for ~ban)
 - `Manage threads` (required for ~threadpreserver)
-- `Manage channels` (required for ~mute and ~lockdown)
 - `Create invite` (used for adding the link to the response for ~invite and ~party; not the most useful feature but can still add functionality)
+- `Manage roles` + `Manage channels` + `Manage threads` (required for ~mute and ~lockdown)
