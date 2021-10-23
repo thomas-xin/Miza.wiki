@@ -1,1 +1,1 @@
-# The old Command Wiki page has been removed. Use https://mizabot.xyz/atlas for an up-to-date and conveniently organized command help page.
+The old Command Wiki page has been removed. Use https://mizabot.xyz/atlas for an up-to-date and conveniently organized command help page.
