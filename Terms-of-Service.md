@@ -1,4 +1,4 @@
-## You must not:
+## As a user, you must not:
 
 - Attempt to abuse or sabotage the API by spamming requests, or by transmitting malware, compression bombs, or otherwise harmful data to the API.
 - Use the API to host illegal content, or content designed for defamation, harrassment, doxxing, or stalking purposes.
