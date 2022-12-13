@@ -1,2 +1,2 @@
 # Welcome to the Miza wiki!
-Some of the documentation on the bot itself is available here. See http://i.mizabot.xyz for the bot's website, and https://rapidapi.com/thomas-xin/api/miza for documentation on the bot's API!
+Some of the documentation on the bot itself is available here. See https://mizabot.xyz for the bot's website, and https://rapidapi.com/thomas-xin/api/miza for documentation on the bot's API!
