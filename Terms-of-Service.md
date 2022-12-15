@@ -6,7 +6,7 @@
 ## The creator of this API is not responsible for:
 
 - Any loss, damage, or other costs induced related to usage of the service, such as uploaded files or operations in progress being lost, or downtime on the server’s end.
-- Leakage of information, private or otherwise, resulting from the actions of users.
+- Leakage of information, private or otherwise, resulting from the actions of irresponsible users.
 ## Other:
 
 - We reserve the right to refuse service with or without notice.
