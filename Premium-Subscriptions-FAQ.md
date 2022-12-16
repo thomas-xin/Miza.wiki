@@ -10,7 +10,7 @@ A: Subscriptions are currently available in three tiers;
 ### Q: Will the prices ever be changed?
 A: As the premium features are still very new, and we have yet to see anyone actually purchase a subscription, the prices are listed relative to the estimated cost according to a temporary free rollout of the premium features early December 2022. Should the total amount of donations Miza receives exceed the cost of API usage from these premium features, all subscription fees are likely to be reduced in the future.
 
-### Q: How does the premium `~ask` command compare to the basic version, or current state-of-the-art AI such as ChatGPT?
+### Q: How does the premium `~ask` command differ from the basic version, or current state-of-the-art AI such as ChatGPT?
 A: The default `~ask` command implementation is relatively simplistic, will often give short or misguided responses, and is unable to hold a lengthy or meaningful conversation. The premium version's AI raises that intelligence to equal or superior to ChatGPT's, is able to write essays and solve maths equally, and will also be less reluctant to answer questions. While ChatGPT is a good assistant, Miza can also be your personal companion.
 - Miza has a customisable personality that can be changed using the `~personality` command, making her already humanlike responses even more so.
 - She additionally has the ability to follow instructions such as adding text to current or future responses, or even rickrolling people!
