@@ -1,3 +1,4 @@
+# https://ko-fi.com/mizabot
 ### Q: Why has Miza begun premium subscriptions?
 A: Miza was free to use from the very beginning and has continued to operate as so for three years. All of those features will stay completely free. However, the newest artificial intelligence models supported have quite a hefty price tag associated with them. As a result, the creator is no longer able to fund the use of those specific features given the size of Miza's audience, and such features have now been moved to the premium-only side. The idea is that the premium subscription fees will help cover the cost of associated API usage for the users involved.
 
