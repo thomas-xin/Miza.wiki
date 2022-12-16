@@ -16,4 +16,4 @@ A: The default `~ask` command implementation is relatively simplistic, will ofte
 - Miza has a customisable personality that can be changed using the `~personality` command, making her already humanlike responses even more so.
 - She additionally has the ability to follow instructions such as adding text to current or future responses, or even rickrolling people!
 - Miza can also be a roleplay partner or a dating sim, tries harder to understand phrases using multiple sources, and unlike ChatGPT is connected to the internet, allowing her to fetch current up-to-date information realtime.
-<img src="https://cdn.discordapp.com/attachments/880864129081044993/1053177724979646514/ppt3289.pptm_Autosaved.png">
+<img src="https://cdn.discordapp.com/attachments/731709481863479436/1053319682163232788/ppt3289.pptm_Autosaved.png">
