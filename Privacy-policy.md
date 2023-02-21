@@ -20,4 +20,22 @@ Miza requires the data within messages being posted in servers, for the followin
 ## Opting out
 To opt out from Miza seeing your message content, one can perform either of the options for opting out of Miza's member list. Deleting the message or waiting up to 28 days will also work, upon which Miza will automatically wipe the cached messages from her database. Such message data will never be directly accessed, is encrypted in stasis, only to be used for the purposes listed above.
 
+# Server data
+Apart from messages and member list, Miza also will store the following data when appropriate (this data will never be directly accessed or sold, only used to improve ability and efficiency of commands, for example recalling messages when asked);
+- Miza will store server, channel and user IDs for most commands that have a saved state
+- Miza will keep a cache of user avatar icons so they do not disappear once the associated image disappears from Discord 
+- Miza will keep a log of user events for the ~activity command
+- As a fun feature, Miza has a 1 in 1000 chance of reacting to any message with a sparkle; this also awards extra currency to the user
+
+## Opting out
+These stores of data are less specific and thus not as easy to opt out of. For the instances of data associated to commands, you would once again need to remove Miza from the relevant server. As for single users who do not want her services, you may block Miza, which will stop all logging and reactions.
+
+# Filehost
+Miza has a file hosting service at https://mizabot.xyz/files. This service is completely free to use, is secured by HTTPS, and as of the latest updates, no longer has a lifetime or filesize limit for uploads. The following privacy concerns are addressed here:
+- Uploaded files are retained as byte chunks, and are not stored in a directly readable format normally.
+- Files may be backed up and copied internally, but will never be accessed by anyone besides the uploader and whomever they share the link with.
+- An edit link is provided with every uploaded file. This link grants the ability to edit or delete the file, which will immediately and permanently remove the existing file and all cached copies on the server.
+- Files that are deleted are not retrievable. Under specific circumstances, a backup may be available for files that have existed for more than a day, but this must be discussed with the bot owners in private.
+- We value your privacy and will never open your files without permission, but this also makes the site vulnerable to scams, malware, and other illegal content. If there are any links shared that you believe violate terms of service or laws, please report!
+
 For any further questions or issues, as always, join the [support server](https://discord.gg/cbKQKAr)!
