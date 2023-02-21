@@ -34,7 +34,7 @@ These stores of data are less specific and thus not as easy to opt out of. For t
 Miza has a file hosting service at https://mizabot.xyz/files. This service is completely free to use, is secured by HTTPS, and as of the latest updates, no longer has a lifetime or filesize limit for uploads. The following privacy concerns are addressed here:
 - Uploaded files are retained as byte chunks across different servers, and are not stored in a directly readable format normally.
 - File data may be backed up and copied internally for stability purposes, but will never be accessed by anyone besides the uploader and whomever they share the link with.
-- An edit link is provided with every uploaded file. This link grants the ability to replace or delete the file, which will immediately and permanently remove the existing file and all cached as well as backup copies on the server and cloud.
+- An edit link is provided with every uploaded file. This link grants the ability to replace or delete the file, which will immediately and permanently remove the existing file, links, as well as all cache and backup copies on the server and cloud.
 - Files that are deleted through the edit page are not retrievable under any circumstance. If you believe a file you uploaded went missing through other means, please make a report in the support server. Under these circumstances, a backup may still be available.
 - We value your privacy and will never open your files without permission, but this also makes the site vulnerable to scams, malware, and other illegal content. If there are any links shared that you believe violate terms of service or laws, please report!
 
