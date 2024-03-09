@@ -4,7 +4,7 @@
 
 - Attempt to abuse or sabotage the API by spamming requests, or by transmitting malware, compression bombs, or otherwise harmful data to the API.
 - Use the API to host illegal content, or content designed for defamation, hate, harrassment, doxxing, scamming, or stalking purposes.
-- Attempt to use the API to obtain private information related to the host, or other users of the API. This excludes IP addresses which may be stored for polling.
+- Attempt to use the API to obtain private information related to the host, or other users of the API. This excludes backend IP addresses which may be stored for polling.
 ## The creator of this API is not responsible for:
 
 - Any loss, damage, or other costs induced related to usage of the service, such as uploaded files or operations in progress being lost, or downtime on the server’s end.
