@@ -9,7 +9,7 @@
 # Content
 - You may provide input to the service, and receive output respectively, in the form of text or files. You are responsible for content you upload. This includes mature content, which must respect age restriction policies such as NSFW tags/channels.
 - In the event that content is found to be illegal, stolen or otherwise in violation of copyrights or the terms of service, please contact the support server to report.
-### Content created through "Generative AI" (commands such as ~art and ~ask) has the following additional restrictions:
+### Content created through "Generative AI" (commands such as ~art and ~ask) has the following additional restrictions, and as technology develops they are in place both to discourage misinformation and to preserve the value of human effort;
 - Content produced is non-copyrightable, and the service does not grant ownership of outputs to its users, nor does it claim ownership itself.
 - You must not claim the output as your own work, or otherwise make any attempt to falsely represent the AI's output as produced or owned by a human.
 - In particular, the AI-based image generators are intended to be used for inspiration or reference only. You must not utilise any images produced for commercial, profit, or legal purposes. This excludes filters that input and output an image.
