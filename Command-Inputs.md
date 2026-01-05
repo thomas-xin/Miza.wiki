@@ -1,7 +1,7 @@
-Miza's command inputs are structured as command-line arguments.
+## Miza's command inputs are structured as command-line arguments.
 
 Each command includes a *schema*, instructions for structuring and organising inputs.<br />
-Inputs are documented as <name:type>, where name represents the argument's name, and type represents expected [data type](https://wikipedia.org/wiki/Data_type). Where possible, commands are interpreted case-insensitive.<br />
+Inputs are documented as `<name:type>`, where *name* represents the argument's name, and *type* represents expected [data type](https://wikipedia.org/wiki/Data_type). Where possible, commands are interpreted case-insensitive.<br />
 Arguments are interpreted from message content or slash command input in the following priority:
 - Quoted strings (e.g. `"Hello World"`, `'this *is* "a" single argument'`)
 - Space separators (e.g. ``"here" are 'five' `separate` arguments``)
