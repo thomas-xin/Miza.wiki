@@ -42,6 +42,7 @@ The list of available data types and their functionality are below. Unless speci
 - `colour`: A colour tuple of 3 or 4 numbers, supplied as either case-insensitive [name](https://en.wikipedia.org/wiki/List_of_colors_(compact)), hex code, or comma-separated values
 - `filesize`: A non-negative number followed by an optional scaling factor, representing the [binary unit for bytes of digital information](https://en.wikipedia.org/wiki/Binary_prefix)
   - (e.g. `1000`, `5KiB`, `1.6mb`).
-- `timedelta`: A timestamp representing a duration of time. Uses the [dynamic-datetime](https://pypi.org/project/Dynamic-DateTime/) library for intelligent parsing in English
+- `timedelta`: A timestamp representing a duration of time. Uses the [dynamic-datetime](https://pypi.org/project/Dynamic-DateTime/) library for intelligent parsing in English, and may also accept Discord and Unix timestamps
+  - (e.g. `3h40m`)
+- `datetime`: A timestamp representing a date and optionally time of day. Timedelta inputs will be converted to a point before or after the current time. Also accepts Discord and Unix timestamps
   - (e.g. `2 hours before last december 22nd, utc-12`)
-- `datetime`: A timestamp representing a date and optionally time of day. Timedelta inputs will be interpreted as a point before or after the current time
