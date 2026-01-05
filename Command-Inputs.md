@@ -34,7 +34,7 @@ The list of available data types and their functionality are below. Unless speci
 - `emoji`: An emoji, supplied either as unicode, Discord representation, Discord emoji ID or Discord emoji URL
 - `bool`: A [boolean value](https://en.wikipedia.org/wiki/Boolean_data_type), representing True or False, typically interpreted via the presence of `--keyword` or `--no-keyword`
 - `enum`: An [enumerated value](https://en.wikipedia.org/wiki/Enumerated_type), representing one of a list of text choices, interpreted as `--keyword value` or simply `--value` if it does not conflict with any other keywords.
-- `number`: Any number, represented by decimal notation or equation that may be evaluated
+- `number`: Any number, represented by decimal notation or equation that may be evaluated by [SymPy](https://www.sympy.org/en/index.html)
   - (e.g. `1`, `-5.678e10`, `sin(pi/5)`, `sqrt(lim(diff(-atan(x)),x=-sqrt(-1.01)))`)
 - `integer`: Any positive or negative natural number; floating points will be rounded
 - `resolution`: Two non-negative numbers separated by `:`, `x`, `*`, `×` or `,`; one or both may be omitted by specifying `-` instead, for commands that permit this
