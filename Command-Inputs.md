@@ -40,7 +40,7 @@ The list of available data types and their functionality are below. Unless speci
 - `resolution`: Two non-negative numbers separated by `:`, `x`, `*`, `×` or `,`; one or both may be omitted by specifying `-` instead, for commands that permit this
 - `index`: An integer or [slice syntax](https://python-reference.readthedocs.io/en/latest/docs/brackets/slicing.html), in either Python (`:`) or Rust (`..`) syntax
 - `colour`: A colour tuple of 3 or 4 numbers, supplied as either case-insensitive [name](https://en.wikipedia.org/wiki/List_of_colors_(compact)), hex code, or comma-separated values
-- `filesize`: A non-negative number followed by an optional scaling factor, representing the unit for bytes of digital information
+- `filesize`: A non-negative number followed by an optional scaling factor, representing the [binary unit for bytes of digital information](https://en.wikipedia.org/wiki/Binary_prefix)
   - (e.g. `1000`, `5KiB`, `1.6mb`).
 - `timedelta`: A timestamp representing a duration of time. Uses the [dynamic-datetime](https://pypi.org/project/Dynamic-DateTime/) library for intelligent parsing in English
   - (e.g. `2 hours before last december 22nd, utc-12`)
