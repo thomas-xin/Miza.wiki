@@ -14,7 +14,7 @@ This means that the following uses are identical:
 - `~resize webp 512kb lanczos 320x180`
 - `~RESIZE Lanczos 320*180 WEBP .5mb`
 - `~ReSize -r 320:180 -f webp --filesize 0.5MiB --lanczos`
-- ``~Resize --filesize="512kB" --mode='LANCZOS' --format=`WebP` --resolution='320×180'``
+- `~Resize --filesize="512kB" --mode='LANCZOS' --format="WebP --resolution='320×180'`
 
 The list of available data types and their functionality are below. Unless specified, arguments are *case-insensitive*:
 - `string`: Any unicode text, case-sensitive, greedy (will take all other unmatched arguments in the command)
