@@ -33,6 +33,7 @@ The list of available data types and their functionality are below. Unless speci
 - `message`: A Discord message, supplied by URL or ID (must be in the current channel)
 - `emoji`: An emoji, supplied either as unicode, Discord representation, Discord emoji ID or Discord emoji URL
 - `bool`: A [boolean value](https://en.wikipedia.org/wiki/Boolean_data_type), representing True or False, typically interpreted via the presence of `--keyword` or `--no-keyword`
+- `ternary`: A [nullable](https://en.wikipedia.org/wiki/Nullable_type) boolean, representing True, False or None. Functions similarly to `bool` but has a third option for none/null values, typically used to distinguish a no-op from a disable operation.
 - `enum`: An [enumerated value](https://en.wikipedia.org/wiki/Enumerated_type), representing one of a list of text choices, interpreted as `--keyword value` or simply `--value` if it does not conflict with any other keywords.
 - `number`: Any number, represented by decimal notation or equation that may be evaluated by [SymPy](https://www.sympy.org/en/index.html)
   - (e.g. `1`, `-5.678e10`, `sin(pi/5)`, `sqrt(lim(diff(-atan(x)),x=-sqrt(-1.01)))`)
